@@ -1,16 +1,39 @@
-## Hi there 👋
+## Hey there — I'm auroralaksono14 👋
 
-<!--
-**auroralaksono14/auroralaksono14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Keeping production simple, observable, and easy to roll back. Based in Bandung.
 
-Here are some ideas to get you started:
+<table>
+<tr>
+<td valign="top" width="58%">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🧩 Designing clean APIs and self-contained services
+- 🤝 Always up for pairing on interesting developer tools
+- 📖 Digging into internals, protocols, and query plans
+- ⚡ Fun fact: coffee first, then git bisect
+- ✨ Small commits, honest changelogs
+
+![PHOENIX](https://img.shields.io/badge/PHOENIX-d97706?style=for-the-badge) ![ECTO](https://img.shields.io/badge/ECTO-d97706?style=for-the-badge) ![LIVEVIEW](https://img.shields.io/badge/LIVEVIEW-d97706?style=for-the-badge) ![ELIXIR](https://img.shields.io/badge/ELIXIR-d97706?style=for-the-badge)
+
+</td>
+<td valign="top" width="42%">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=auroralaksono14&theme=gruvbox" alt="auroralaksono14 GitHub stats" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=auroralaksono14&theme=gruvbox" alt="Contribution graph" />
+
+</td>
+</tr>
+</table>
+
+<img width="420" src="https://streak-stats.demolab.com/?user=auroralaksono14&theme=gruvbox&hide_border=true&background=0D1117&ring=d97706&fire=d97706&currStreakLabel=d97706" alt="auroralaksono14 streak" />
+
+#### Currently
+
+- 🐳 trimming container images down to the essentials
+- 🚲 evening rides when the CI pipeline is green
+- 📥 clearing out the weekend reading queue
+
+---
+
+![Followers](https://img.shields.io/github/followers/auroralaksono14?style=flat-square&logo=github&label=Followers&color=181717) [![GitHub](https://img.shields.io/badge/GITHUB-%40AURORALAKSONO14-d97706?style=for-the-badge&logo=github&logoColor=white)](https://github.com/auroralaksono14)
+
+<sub>If a repo here helped, a star is enough of a thank you.</sub>
